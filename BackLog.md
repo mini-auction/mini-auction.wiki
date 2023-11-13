@@ -5,4 +5,4 @@ aggregate 별로 구분 지어 기록하도록 하자.<br>
 ## Member aggregate
 1. 
 ## Auction aggregate
-1. 
+1. getAuctionListByStateIsWaiting indexing 이후에 leftJoin, innerJoin 성능 비교
