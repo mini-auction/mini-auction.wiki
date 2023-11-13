@@ -5,4 +5,4 @@ aggregate 별로 구분 지어 기록하도록 하자.<br>
 ## Member aggregate
 1. 
 ## Auction aggregate
-1. getAuctionListByStateIsWaiting 메서드 subquery와 join 성능 비교
+1. 
