@@ -7,3 +7,4 @@ aggregate 별로 구분 지어 기록하도록 하자.<br>
 ## Auction aggregate
 - [ ] getAuctionListByStateIsWaiting indexing 이후에 leftJoin, innerJoin 성능 비교.
 - [ ] auction 생성 & 수정시 memberId 검증 -> 토큰에서 memeberId 꺼내와서 체크하는 것으로 수정. 
+- [ ] auction 수정 & 삭제시 state 체크 추가.
